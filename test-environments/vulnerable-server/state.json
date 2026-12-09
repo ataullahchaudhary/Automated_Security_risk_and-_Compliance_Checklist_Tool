@@ -1,0 +1,10 @@
+{
+ "auditd": "disabled",
+ "mac": "disabled",
+ "file_modes": {
+  "/etc/shadow": "0666"
+ },
+ "firewall": "inactive",
+ "telnet": "present",
+ "unattended_upgrades": "disabled"
+}

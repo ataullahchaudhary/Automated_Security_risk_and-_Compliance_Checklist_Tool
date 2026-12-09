@@ -1,0 +1,16 @@
+# This is the sshd server system-wide configuration file.  See sshd_config(5).
+Include /etc/ssh/sshd_config.d/*.conf
+
+Port 22
+#AddressFamily any
+UsePAM yes
+
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords yes
+MaxAuthTries 10
+X11Forwarding yes
+ClientAliveInterval 0
+Ciphers 3des-cbc,aes128-cbc,arcfour
+
+Subsystem sftp /usr/lib/openssh/sftp-server

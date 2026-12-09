@@ -1,0 +1,16 @@
+#
+# /etc/login.defs - Configuration control definitions for the login package.
+#
+MAIL_DIR        /var/mail
+FAILLOG_ENAB    yes
+LOG_OK_LOGINS   no
+SYSLOG_SU_ENAB  yes
+SYSLOG_SG_ENAB  yes
+ENV_SUPATH      PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+PASS_MAX_DAYS   60
+PASS_MIN_DAYS   0
+PASS_WARN_AGE   7
+UID_MIN         1000
+UID_MAX         60000
+UMASK           022
+ENCRYPT_METHOD  YESCRYPT
